@@ -1,0 +1,74 @@
+/* Ofício Barbearia: tema sobre a base do modelo */
+@font-face{font-family:Condensed;src:url('assets/display.woff2') format('woff2');font-weight:100 900;font-display:swap}
+:root{
+  --paper:#eee8dc;--cream:#e2d9c8;--card:#f7f3ea;--ink:#151c18;--muted:#59625b;--line:#d6ccba;
+  --wine:#8a6630;--wine-dark:#1f2b24;--rose:#d9cbb0;--gold:#c49a55;--green:#1f2b24;
+  --display:Condensed,"Big Shoulders Display","Arial Narrow",sans-serif
+}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.005em;line-height:.95;font-variation-settings:normal}
+h3{font-weight:700;letter-spacing:.005em}
+.chip{text-transform:none;letter-spacing:.02em;font-size:12.5px;font-weight:500;color:var(--wine-dark)}
+.chip-glass{color:#fff}
+.wordmark{font-family:var(--display);font-weight:800;font-size:30px;letter-spacing:.04em;line-height:.9}
+.brand-caption{letter-spacing:.32em}
+.hero h1{font-size:clamp(3.4rem,7vw,7rem);max-width:10ch;line-height:.9}
+.m-statement{font-family:var(--display);font-weight:600;font-size:clamp(2rem,3.4vw,3.2rem);line-height:1.02;letter-spacing:0}
+.step h2,.space-copy h2,.final-copy h2{line-height:.95}
+
+/* tons escuros em verde-garrafa */
+.pill-dark{background:var(--ink)}.pill-dark:hover{background:#26332c}
+.site-header.scrolled{background:#f7f3eae6;box-shadow:0 10px 30px #151c1814}
+.hero-frame{background:var(--ink)}
+.hero-bg:after{background:linear-gradient(90deg,#121915eb 0%,#121915b3 32%,#12191530 60%,transparent 78%),linear-gradient(0deg,#0f15128c 0%,transparent 40%)}
+.tag{background:#151c18b3}
+.final-frame:after{background:radial-gradient(ellipse at center,#1a241ec4,#121915f2 70%)}
+dialog::backdrop{background:#151c1880}
+.badge{background:var(--wine)}
+.stars{color:var(--gold)}
+@media (max-width:760px){
+  .site-header.menu-open,#menu.open{background:#f7f3ea}
+  .hero-bg:after{background:linear-gradient(0deg,var(--ink) 0%,#151c18d9 12%,transparent 45%)}
+  .hero-content,.hero-frame{background:var(--ink)}
+}
+
+/* cápsulas de vidro com ícones */
+.swatch .ray-pill{background:linear-gradient(160deg,#ffffff38,#ffffff0d 55%,#ffffff1a);border:1px solid #ffffff59;-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3);box-shadow:inset 0 1px 0 #ffffff80,inset 0 -1px 0 #ffffff1f,0 12px 30px #00000040;padding-top:7px;gap:14px;overflow:hidden}
+.swatch .ray-pill:after{content:"";position:absolute;inset:1px;border-radius:inherit;background:linear-gradient(90deg,#ffffff2e,transparent 38%,transparent 72%,#ffffff14);pointer-events:none}
+.swatch .ray-pill span{color:#fff;font-weight:500;letter-spacing:.04em;position:relative;z-index:1;text-shadow:0 1px 8px #00000059}
+.swatch .ray-pill .ico{width:42px;height:42px;background:#ffffff1f;border:1px solid #ffffff70;box-shadow:inset 0 1px 0 #ffffff66;color:#fff;position:relative;z-index:1}
+.ray.swatch:hover .ray-pill,.ray.swatch:focus-visible .ray-pill{background:linear-gradient(160deg,#ffffff66,#ffffff2e 55%,#ffffff40);transform:translateY(-16px);box-shadow:inset 0 1px 0 #ffffffb3,0 18px 38px #00000052}
+.ray.swatch:hover .ray-pill span,.ray.swatch:focus-visible .ray-pill span{color:#fff}
+.ray.swatch:hover .ray-pill .ico,.ray.swatch:focus-visible .ray-pill .ico{background:var(--gold);border-color:#ffffffa0;color:var(--ink)}
+.chips-mobile button{padding-left:8px;gap:8px}
+.chips-mobile .ico-s{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--ink);color:var(--gold)}
+.chips-mobile .ico-s svg{width:15px;height:15px}
+
+/* barbeiros */
+.team{padding:clamp(90px,11vw,150px) 0}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px);margin-top:56px}
+.member-photo{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/5}
+.member-photo img{transition:transform 1.2s var(--ease-out)}
+.member:hover .member-photo img{transform:scale(1.04)}
+.member figcaption{padding:20px 4px 0}
+.member h3{font-size:2rem}
+.member p{margin-top:6px;color:var(--ink)}
+.member span{display:block;margin-top:2px;font-size:14px;color:var(--wine)}
+@media (max-width:760px){
+  .team-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--gutter));padding-inline:var(--gutter);scrollbar-width:none}
+  .member{scroll-snap-align:start}
+}
+
+/* espaço: painel escuro com a foto à direita */
+@media (min-width:761px){
+  .space-frame{background:var(--ink);height:auto;min-height:620px;display:flex;align-items:center}
+  .space-frame>img{left:auto;right:0;width:50%}
+  .space-frame:after{background:linear-gradient(90deg,var(--ink) 50%,#151c1800 64%)}
+  .space-copy{position:relative;left:auto;bottom:auto;padding:80px var(--gutter);width:min(640px,52%)}
+}
+.hero-bg img{object-position:70% 30%}
+.m-statement{color:var(--ink)}
+.quotes blockquote p,.faq summary{font-family:var(--sans);font-weight:500;letter-spacing:0;line-height:1.45}
+.quotes blockquote p{font-size:1.05rem}
+.faq summary{font-size:1.08rem}
+.final-frame:after{background:radial-gradient(ellipse at center,#1a241ed9,#121915b3 75%)}
+.quotes p{color:var(--ink)}
