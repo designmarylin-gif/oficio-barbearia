@@ -72,3 +72,8 @@ dialog::backdrop{background:#151c1880}
 .faq summary{font-size:1.08rem}
 .final-frame:after{background:radial-gradient(ellipse at center,#1a241ed9,#121915b3 75%)}
 .quotes p{color:var(--ink)}
+/* títulos em caixa alta */
+h1,h2,h3,.wordmark,.m-statement{text-transform:uppercase}
+h1,h2{letter-spacing:.01em}
+h3{letter-spacing:.03em}
+.m-statement{letter-spacing:.01em;line-height:1.05}
